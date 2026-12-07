@@ -80,11 +80,11 @@ results/        archived result files backing every number in the paper
 | Table 10 (runtime) | `code/runtime_timing.py`, `code/ep_ablation_runtime.py` | `results/ablation_runtime_tradeoff.json` |
 | Table 11 (zero-shot transfer) | `code/fusion_official.py` | `results/official_zeroshot_{val,test}_s0.json`, `results/official_refit_{val,test}.json` |
 | Fig. 2 (score band) | `code/score_band.py` | `results/score_band_s0.json` |
-| Fig. 4 (operating point / FROC) | `code/ep_round6_analysis.py` | `results/round6_froc.json`, `results/froc_headline_s0.json` |
+| Fig. 7 (operating point / FROC) | `code/ep_round6_analysis.py` | `results/round6_froc.json`, `results/froc_headline_s0.json` |
 | Fig. 6 (budget sweep) | `code/op_sweep.py` | `results/op_sweep_s*.json` |
-| Fig. 8 (calibration size) | `code/ep_calibration.py` | `results/eq_calsize_s0.json` |
-| Fig. 9 (weights) | `code/ep_analysis.py` | `results/weights_sixseeds.json` |
-| Fig. 10 (scatter diagnostic) | `code/ep_round6_analysis.py` | `results/round6_scatter.json` |
+| Fig. 9 (calibration size) | `code/ep_calibration.py` | `results/eq_calsize_s0.json` |
+| Fig. 11 (weights) | `code/ep_analysis.py` | `results/weights_sixseeds.json` |
+| Fig. 5 (scatter diagnostic) | `code/ep_round6_analysis.py` | `results/round6_scatter.json` |
 | Diagnostics (Sec. 4.13) | `code/diag_gap.py`, `code/ep_labelfree_proxy.py` | `results/diag_ghat_streams.json`, `results/diag_labelfree_proxy.json` |
 | Cross-family (YOLOv8n / RT-DETR) | `code/ep_rtdetr_diag.py` | `results/rtdetr_diag_data18.json`, `results/h1_wilson_v8n_s0.json`, `results/fusion_v8n_s0.json`, `results/fusion_v5_rtdetr_s0.json` |
 | Evaluation-denominator audit | `code/eval_incl356.py` | `results/patch356_summary.json` |
