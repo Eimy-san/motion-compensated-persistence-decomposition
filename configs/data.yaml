@@ -1,0 +1,6 @@
+# BeltCrack9kd volume-1 pilot split (NON-OFFICIAL, predeclared)
+path: /root/dataset_split
+train: images/train
+val: images/val
+names:
+  0: crack

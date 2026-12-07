@@ -1,0 +1,27 @@
+{
+  "h7": {
+    "train_rows": 130120,
+    "weights": [
+      0.8195842165971102,
+      -0.6387140191881735,
+      -0.05904009397637031,
+      -0.8789174753485824,
+      -0.05054063374024439,
+      -0.0575291359926995,
+      10.200711612434048,
+      -0.14528641149733737
+    ],
+    "intercept": -2.254067978590291,
+    "feature_names": [
+      "cam_persist2",
+      "disp_ratio_raw",
+      "flow_consistency",
+      "persist_lowdisp",
+      "track_len_belt",
+      "track_len_cam",
+      "track_score_mean",
+      "track_disp_cons"
+    ],
+    "fit_pool": "full train partition (data1-18 minus data5/data11/data18), 7152-frame coverage"
+  }
+}

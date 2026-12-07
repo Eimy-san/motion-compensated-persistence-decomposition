@@ -1,0 +1,50 @@
+{
+  "h7": {
+    "train_rows": 40596,
+    "weights": [
+      1.2675331485572876,
+      -1.0488772049282427,
+      0.0004837693550841058,
+      -1.2590532038562512,
+      -0.053354487459093186,
+      -0.06147420988443364,
+      10.158626289356148,
+      -0.03236359789839855
+    ],
+    "intercept": -2.2834885614272262,
+    "feature_names": [
+      "cam_persist2",
+      "disp_ratio_raw",
+      "flow_consistency",
+      "persist_lowdisp",
+      "track_len_belt",
+      "track_len_cam",
+      "track_score_mean",
+      "track_disp_cons"
+    ],
+    "feature_set": "full"
+  },
+  "ap": {
+    "train_pool": {
+      "single": 0.9198025370877428,
+      "rule": 0.9161565276532261,
+      "fused": 0.9091012161610936
+    },
+    "calib": {},
+    "headline": {
+      "single": 0.915212049511793,
+      "rule": 0.9087479390010409,
+      "fused": 0.9130930352885304
+    }
+  },
+  "recall_fp2_headline": {
+    "single": 0.9898477157360406,
+    "rule": 0.9868020304568528,
+    "fused": 0.983756345177665
+  },
+  "decision": {
+    "headline_fused_minus_single": -0.0021190142232626608,
+    "recall_drop_fused_vs_single": 0.006091370558375608,
+    "h7_pass": false
+  }
+}

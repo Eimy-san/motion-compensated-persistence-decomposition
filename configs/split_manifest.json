@@ -1,0 +1,6 @@
+{
+  "images/train": 1506,
+  "images/val": 1191,
+  "labels/train": 1506,
+  "labels/val": 1191
+}

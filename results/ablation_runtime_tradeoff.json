@@ -1,0 +1,42 @@
+{
+ "protocol": {
+  "evaluator": "ep_analysis.eval_seq",
+  "weights": "frozen fusion_v5_s0 h7",
+  "frames": "data18 985"
+ },
+ "archived": {
+  "ap_single": 0.8785336143287664,
+  "ap_fused": 0.8922069721202732,
+  "recall_fp2_single": 0.9634517766497462,
+  "recall_fp2_fused": 0.983756345177665,
+  "frames": 985
+ },
+ "flow960": {
+  "ap_single": 0.915212049511793,
+  "ap_fused": 0.9135728939997777,
+  "recall_fp2_single": 0.9898477157360406,
+  "recall_fp2_fused": 0.9827411167512691,
+  "frames": 985
+ },
+ "flow640": {
+  "ap_single": 0.915212049511793,
+  "ap_fused": 0.9156233585084018,
+  "recall_fp2_single": 0.9898477157360406,
+  "recall_fp2_fused": 0.9827411167512691,
+  "frames": 985
+ },
+ "flow480": {
+  "ap_single": 0.915212049511793,
+  "ap_fused": 0.91694396993873,
+  "recall_fp2_single": 0.9898477157360406,
+  "recall_fp2_fused": 0.9827411167512691,
+  "frames": 985
+ },
+ "flow960_lag1": {
+  "ap_single": 0.915212049511793,
+  "ap_fused": 0.9138288337849357,
+  "recall_fp2_single": 0.9898477157360406,
+  "recall_fp2_fused": 0.9817258883248731,
+  "frames": 985
+ }
+}
